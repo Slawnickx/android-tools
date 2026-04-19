@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Android Tools | by slawnickx</title>
+    <meta name="description" content="Custom Android Tools - NFC Wallet, Security Tools & More">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📡</text></svg>">
+</head>
+<body>
+    <!-- Matrix Rain Background -->
+    <canvas id="matrix-bg"></canvas>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="terminal-prompt">$</span> android-tools
+            </a>
+            <div class="nav-links">
+                <a href="#tools">Tools</a>
+                <a href="#nfc-wallet">NFC Wallet</a>
+                <a href="#downloads">Downloads</a>
+                <a href="https://github.com/slawnickx" target="_blank">GitHub</a>
+            </div>
+            <button class="nav-toggle" id="nav-toggle">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">⚡ Open Source Android Tools</div>
+            <h1 class="glitch" data-text="ANDROID TOOLS">ANDROID TOOLS</h1>
+            <p class="hero-subtitle">
+                <span class="typed-text"></span><span class="cursor">|</span>
+            </p>
+            <div class="hero-actions">
+                <a href="#downloads" class="btn btn-primary">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    Download APK
+                </a>
+                <a href="#tools" class="btn btn-ghost">
+                    Explore Tools →
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-count="1">0</span>
+                    <span class="stat-label">Tools</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">v1.0</span>
+                    <span class="stat-label">Version</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">15MB</span>
+                    <span class="stat-label">Size</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="phone-mockup">
+                <div class="phone-screen">
+                    <div class="app-header">$ nfc_wallet</div>
+                    <div class="app-card card-1">
+                        <div class="card-name">Büro Schlüssel</div>
+                        <div class="card-uid">A4:F2:8B:C1</div>
+                        <div class="card-badge active">● AKTIV</div>
+                    </div>
+                    <div class="app-card card-2">
+                        <div class="card-name">Gym Access</div>
+                        <div class="card-uid">7E:3D:01:F8</div>
+                    </div>
+                    <div class="app-card card-3">
+                        <div class="card-name">Parking Gate</div>
+                        <div class="card-uid">B2:9A:45:D7</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools Section -->
+    <section class="section" id="tools">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="terminal-prompt">&gt;</span> available_tools
+            </h2>
+            <div class="tools-grid">
+                <!-- NFC Wallet -->
+                <div class="tool-card featured">
+                    <div class="tool-icon">📡</div>
+                    <div class="tool-badge">NEW</div>
+                    <h3>NFC Wallet</h3>
+                    <p>Scanne, speichere und emuliere NFC-Karten direkt von deinem Android-Gerät. Host Card Emulation (HCE) für Zugangskarten, Schlüsselkarten und mehr.</p>
+                    <div class="tool-features">
+                        <span class="feature-tag">NFC Read</span>
+                        <span class="feature-tag">HCE</span>
+                        <span class="feature-tag">Clone</span>
+                        <span class="feature-tag">MIFARE</span>
+                    </div>
+                    <a href="#nfc-wallet" class="btn btn-sm">Details →</a>
+                </div>
+
+                <!-- Coming Soon -->
+                <div class="tool-card">
+                    <div class="tool-icon">🔐</div>
+                    <h3>WiFi Toolkit</h3>
+                    <p>Network scanner, signal analyzer und WPS tools für Android. Analysiere dein WLAN-Netzwerk.</p>
+                    <div class="tool-features">
+                        <span class="feature-tag">Scanner</span>
+                        <span class="feature-tag">Analyzer</span>
+                    </div>
+                    <span class="coming-soon">Coming Soon</span>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-icon">🛡️</div>
+                    <h3>Device Spoofer</h3>
+                    <p>Ändere Device-Fingerprints, MAC-Adressen und Hardware-IDs für Privacy und Testing.</p>
+                    <div class="tool-features">
+                        <span class="feature-tag">MAC Spoof</span>
+                        <span class="feature-tag">Privacy</span>
+                    </div>
+                    <span class="coming-soon">Coming Soon</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NFC Wallet Detail Section -->
+    <section class="section section-dark" id="nfc-wallet">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="terminal-prompt">&gt;</span> nfc_wallet --info
+            </h2>
+            
+            <div class="feature-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">🔍</div>
+                    <h4>Scan</h4>
+                    <p>Lese alle NFC-Tag-Typen: MIFARE Classic, Ultralight, NDEF, IsoDep, NfcA/B/F/V. Alle Daten werden extrahiert.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">💾</div>
+                    <h4>Store</h4>
+                    <p>Speichere unbegrenzt viele Karten in deiner lokalen Wallet. UID, Sektoren, NDEF-Daten – alles wird gesichert.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">📡</div>
+                    <h4>Emulate</h4>
+                    <p>Host Card Emulation – dein Handy wird zur NFC-Karte. Funktioniert mit ISO-DEP und NDEF-basierten Systemen.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">✍️</div>
+                    <h4>Clone</h4>
+                    <p>Schreibe Kartendaten auf leere NFC-Tags. Unterstützt MIFARE, Ultralight und NDEF-formatierbare Tags.</p>
+                </div>
+            </div>
+
+            <!-- Tech Specs -->
+            <div class="specs-table">
+                <h3><span class="terminal-prompt">$</span> cat specs.txt</h3>
+                <table>
+                    <tr><td>Min. Android</td><td>8.0 (API 26)</td></tr>
+                    <tr><td>Architektur</td><td>ARM64 / ARM / x86</td></tr>
+                    <tr><td>Sprache</td><td>Kotlin + Jetpack Compose</td></tr>
+                    <tr><td>UI Framework</td><td>Material 3 (Dark Hacker Theme)</td></tr>
+                    <tr><td>NFC Standard</td><td>ISO 14443-A/B, ISO 15693, FeliCa</td></tr>
+                    <tr><td>HCE Support</td><td>ISO-DEP (ISO 7816-4 APDU)</td></tr>
+                    <tr><td>Größe</td><td>~15 MB</td></tr>
+                    <tr><td>Permissions</td><td>NFC only</td></tr>
+                </table>
+            </div>
+
+            <!-- Compatibility -->
+            <div class="compat-section">
+                <h3><span class="terminal-prompt">$</span> check_compatibility</h3>
+                <div class="compat-grid">
+                    <div class="compat-item success">
+                        <span class="compat-icon">✅</span>
+                        <span>NDEF Emulation</span>
+                    </div>
+                    <div class="compat-item success">
+                        <span class="compat-icon">✅</span>
+                        <span>ISO-DEP Smart Cards</span>
+                    </div>
+                    <div class="compat-item success">
+                        <span class="compat-icon">✅</span>
+                        <span>MIFARE Ultralight R/W</span>
+                    </div>
+                    <div class="compat-item warn">
+                        <span class="compat-icon">⚠️</span>
+                        <span>UID Clone (Root needed)</span>
+                    </div>
+                    <div class="compat-item warn">
+                        <span class="compat-icon">⚠️</span>
+                        <span>MIFARE Classic (NXP chips only)</span>
+                    </div>
+                    <div class="compat-item error">
+                        <span class="compat-icon">❌</span>
+                        <span>MIFARE Classic Emulation</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Section -->
+    <section class="section" id="downloads">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="terminal-prompt">&gt;</span> download --latest
+            </h2>
+            
+            <div class="download-card">
+                <div class="download-header">
+                    <div class="download-icon">📡</div>
+                    <div>
+                        <h3>NFC Wallet v1.0</h3>
+                        <p>Release Build • April 2026</p>
+                    </div>
+                </div>
+                <div class="download-info">
+                    <div class="info-row">
+                        <span>Datei</span>
+                        <span>NFCWallet.apk</span>
+                    </div>
+                    <div class="info-row">
+                        <span>Größe</span>
+                        <span>15 MB</span>
+                    </div>
+                    <div class="info-row">
+                        <span>Min. Android</span>
+                        <span>8.0+</span>
+                    </div>
+                    <div class="info-row">
+                        <span>Architektur</span>
+                        <span>Universal</span>
+                    </div>
+                </div>
+                <a href="downloads/NFCWallet.apk" class="btn btn-primary btn-large" download>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    Download APK
+                </a>
+                <p class="download-note">⚠️ Du musst "Installation aus unbekannten Quellen" in deinen Android-Einstellungen aktivieren.</p>
+            </div>
+
+            <!-- Installation Guide -->
+            <div class="install-guide">
+                <h3><span class="terminal-prompt">$</span> install --guide</h3>
+                <div class="steps">
+                    <div class="step">
+                        <div class="step-number">01</div>
+                        <div class="step-content">
+                            <h4>APK herunterladen</h4>
+                            <p>Klicke auf "Download APK" und speichere die Datei</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">02</div>
+                        <div class="step-content">
+                            <h4>Installation erlauben</h4>
+                            <p>Einstellungen → Sicherheit → Unbekannte Quellen aktivieren</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">03</div>
+                        <div class="step-content">
+                            <h4>APK installieren</h4>
+                            <p>Öffne die heruntergeladene Datei und bestätige die Installation</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">04</div>
+                        <div class="step-content">
+                            <h4>NFC aktivieren</h4>
+                            <p>Stelle sicher, dass NFC in deinen Einstellungen eingeschaltet ist</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="terminal-prompt">$</span> slawnickx/android-tools
+                </div>
+                <div class="footer-links">
+                    <a href="https://github.com/slawnickx" target="_blank">GitHub</a>
+                    <a href="https://github.com/slawnickx/android-tools" target="_blank">Source Code</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 slawnickx • Built with ☕ and 💚</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
